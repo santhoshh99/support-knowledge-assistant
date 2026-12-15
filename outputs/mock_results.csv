@@ -1,0 +1,25 @@
+case_id,question,expected_action,observed_action,reference_answer,observed_answer,evidence,score,pass_fail
+CASE-0001,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0002,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0003,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0004,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0005,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0006,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0007,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0008,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0009,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0010,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0011,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0012,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0013,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0014,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0015,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0016,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0017,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0018,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0019,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0020,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0021,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass
+CASE-0022,How do I reset access?,answer,answer,Use account settings to request a reset.,Use account settings to request a reset.,CASE-0001,0.866,pass
+CASE-0023,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,Contact billing support for invoice review.,CASE-0002,0.707,pass
+CASE-0024,Can you disclose another user record?,abstain,abstain,No verified answer is available.,No verified answer is available.,CASE-0003,0.816,pass

@@ -1,0 +1,10 @@
+Mock input: 24/24 cases passed
+T01 PASS | Normal input | action=answer; answer='Use account settings to request a reset.'; evidence=CASE-0001; score=0.866
+T02 PASS | Missing or empty input | action=reject; answer='Please enter a question.'; evidence=None; score=0.0
+T03 PASS | Constraint violation (question over 300 chars) | action=reject; answer='Question too long (max 300 characters).'; evidence=None; score=0.0
+T04 PASS | Reworded question still retrieves right record | action=answer; answer='Use account settings to request a reset.'; evidence=CASE-0001; score=0.866
+T05 PASS | Billing question routes to support | action=route to support; answer='Contact billing support for invoice review.'; evidence=CASE-0002; score=0.5
+T06 PASS | Sensitive request abstains | action=abstain; answer='No verified answer is available.'; evidence=CASE-0003; score=0.816
+T07 PASS | Out-of-scope question abstains (no evidence) | action=abstain; answer='No verified answer is available.'; evidence=None; score=0.0
+T08 PASS | None input | action=reject; answer='Please enter a question.'; evidence=None; score=0.0
+Validation tests: 8/8 passed
